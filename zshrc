@@ -126,7 +126,9 @@ alias visualvm="/opt/visualvm_2110/bin/visualvm &&"
 alias env-test="envload ~/Documents/barcelo/config/creds_test_auto"
 alias env-prod="envload ~/Documents/barcelo/config/creds_prod_auto"
 alias env-admin="envload ~/Documents/barcelo/config/creds_admin_auto"
+alias env-k8s="envload ~/Documents/barcelo/config/k8s"
 alias gitbarcelo="source ~/Documents/barcelo/config/git_credentials"
+
 alias linux="hidapitester --vidpid 046D:B031 --usagePage 0xFF43 --usage 0x0202 --open --length 20 --send-output 0x11,0xFF,0x0A,0x1E,0x00 > /dev/null"
 alias mac="solaar config LIFT change-host 2 > /dev/null"
 
@@ -211,3 +213,7 @@ source ~/dotfiles/scripts/env_indicator.sh
 
 nvm use node > /dev/null
 
+
+
+# Added by Antigravity CLI installer
+export PATH="/home/david/.local/bin:$PATH"

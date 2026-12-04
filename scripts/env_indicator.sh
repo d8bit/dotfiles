@@ -28,6 +28,7 @@ typeset -gA ENV_INDICATOR_COLORS=(
   prod        red
   pro         red
   production  red
+  k8s         red
   admin       magenta
   pre         yellow
   staging     yellow
@@ -36,7 +37,7 @@ typeset -gA ENV_INDICATOR_COLORS=(
 typeset -g ENV_INDICATOR_DEFAULT_COLOR=blue
 
 # "Dangerous" environments: highlighted indicator and terraform confirmation
-typeset -ga ENV_PROTECTED=(prod pro production admin)
+typeset -ga ENV_PROTECTED=(prod pro production admin k8s)
 
 # Variables that are not tracked when loading
 typeset -ga _ENV_IGNORE_VARS=(_ OLDPWD PWD SHLVL)
