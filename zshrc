@@ -217,3 +217,7 @@ nvm use node > /dev/null
 
 # Added by Antigravity CLI installer
 export PATH="/home/david/.local/bin:$PATH"
+# Added by LM Studio CLI (lms)
+export PATH="$PATH:/Users/deibit/.lmstudio/bin"
+# End of LM Studio CLI section
+
