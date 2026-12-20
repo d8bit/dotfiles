@@ -195,8 +195,13 @@ vim.api.nvim_create_autocmd('QuitPre', {
         end
       end
     end
+    -- Never close the window being quit from (the tree itself, when focused):
+    -- nvim aborts :q/:qa silently if QuitPre closes the current window.
+    local cur = vim.api.nvim_get_current_win()
     if wins == 1 then
-      for _, w in ipairs(trees) do pcall(vim.api.nvim_win_close, w, true) end
+      for _, w in ipairs(trees) do
+        if w ~= cur then pcall(vim.api.nvim_win_close, w, true) end
+      end
     end
   end,
 })
